@@ -38,11 +38,13 @@ This is the main file structure
 ├── node_modules
 ├── public
 ├── src
+├── index.html
 ├── README.md
 ├── tsconfig.json
 ├── package.json
-├── .eslintrc.js
-├── .prettierrc.js
+├── vite.config.ts
+├── eslint.config.js
+├── .prettierrc.cjs
 └── yarn.lock
 ```
 
@@ -51,15 +53,17 @@ Main directories/files to note:
 -   `src` usually includes all your source code. That is where most of your functional code will be.
 -   `README.md` is a form of documentation about the project. It is what you are reading right now.
 -   `package.json` contains important metadata, for example, the dependencies and available scripts in the project.
--   `.eslintrc.js` contains the configuration for ESLint. ESLint is a tool to help enforce code consistency.
--   `.prettierrc.js` contains the configuration for Prettier. Prettier is a tool to help format code.
+-   `index.html` is the page entry point. Vite injects the app from `src/index.tsx`.
+-   `vite.config.ts` contains the configuration for [Vite](https://vite.dev/), the dev server and build tool.
+-   `eslint.config.js` contains the configuration for ESLint. ESLint is a tool to help enforce code consistency.
+-   `.prettierrc.cjs` contains the configuration for Prettier. Prettier is a tool to help format code.
 
 Try changing some source code and see how the app changes.
 
 ## Additional Notes
 
 -   This project uses [Typescript](https://www.typescriptlang.org/).
--   The linting and code formatting rules are specified in `.eslintrc.js` and `.prettierrc.js` respectively.
+-   The linting and code formatting rules are specified in `eslint.config.js` and `.prettierrc.cjs` respectively.
     You may modify the rules.
 -   The available scripts are in `package.json`.
     Here are some scripts that you are likely to use more often:
@@ -69,7 +73,7 @@ Try changing some source code and see how the app changes.
 
 ## Acknowledgements
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+This project was originally bootstrapped with [Create React App](https://github.com/facebook/create-react-app) and now uses [Vite](https://vite.dev/).
 This project uses [MUI](https://mui.com/),
 [TypewriterJS](https://github.com/tameemsafi/typewriterjs#readme),
 [ESLint](https://eslint.org/), [Prettier](https://prettier.io/).
